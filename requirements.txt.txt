@@ -1,0 +1,12 @@
+transformers>=4.46.0
+accelerate>=0.34.0
+bitsandbytes>=0.44.0
+protobuf>=7.0.0
+sentencepiece
+torch
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+tqdm
